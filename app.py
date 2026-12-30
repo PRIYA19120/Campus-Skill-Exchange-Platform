@@ -40,6 +40,10 @@ app.secret_key = "campus_skill_exchange"
 
 init_db(app)
 
+# Create missing tables on first launch (does not delete existing data).
+with app.app_context():
+    db.create_all()
+
 UPLOAD_FOLDER = os.path.join(app.root_path, "uploads")
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 

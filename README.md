@@ -23,7 +23,7 @@ Click the link above to explore the live project.
 
 * **Frontend:** HTML, CSS
 * **Backend:** Python, Flask
-* **Database:** MySQL
+* **Database:** SQLite (default local setup); optional MySQL
 * **Data Structures:** HashMap, Graph, Queue, Priority Queue, Sorting
 * **API:** REST API
 
@@ -114,7 +114,7 @@ The platform can be extended with real-time chat and additional skill categories
 
 1. Clone or download this repository.
 2. Install Python dependencies using pip install -r requirements.txt.
-3. Configure the required environment variables.
+3. No environment variables are required for local SQLite. For optional MySQL, copy `.env.example` to `.env` and configure the database.
 4. Start the Flask application using python app.py.
 
 ## Contribution Guidelines
@@ -122,3 +122,5 @@ The platform can be extended with real-time chat and additional skill categories
 - Keep code clean and readable.
 - Test changes before submitting.
 - Use meaningful commit messages.
+
+See `START_HERE.txt` for exact Windows commands. Tables are created automatically on startup.

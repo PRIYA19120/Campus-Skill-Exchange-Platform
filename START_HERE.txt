@@ -1,0 +1,13 @@
+CAMPUS SKILL EXCHANGE — LOCAL SETUP (Windows)
+1. Extract the ZIP and open the extracted project folder in VS Code.
+2. Open the terminal in that folder and run:
+   py -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   .\.venv\Scripts\python.exe app.py
+3. Open http://127.0.0.1:5000 in your browser.
+4. Register a new account. Check the database at http://127.0.0.1:5000/test-db.
+SQLite creates instance/campus_skills.db automatically. No MySQL server,
+password, cloud account or manual SQL commands are required.
+Existing remote MySQL records are not included in the original ZIP.
+Optional MySQL: copy .env.example to .env, set DB_BACKEND=mysql and enter
+valid credentials for an existing database. Set DB_SSL_CA for cloud TLS if required.
